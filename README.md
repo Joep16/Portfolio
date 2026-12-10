@@ -1,92 +1,46 @@
-# Personal Portfolio Website
+# Yohannes Gebreselassie — Portfolio
 
-A modern and responsive personal portfolio website built to showcase my projects, skills, and experience as a Computer Science developer.
+Personal portfolio for my work as a frontend-focused software developer based in Addis Ababa, Ethiopia.
 
-## 🚀 Live Preview
+## Live site
 
-Coming Soon...
+https://portfolio-jade-ten-29.vercel.app
 
----
+## About
 
-## 📌 Features
+I am a Computer Science graduate interested in junior frontend and React developer opportunities. My work spans responsive websites, interactive web applications, and database-driven systems.
 
-- Responsive design for desktop and mobile
-- Modern UI/UX layout
-- Project showcase section
-- Skills and technologies section
-- Contact section
-- Smooth navigation
-- Clean and organized structure
+## Featured work
 
----
+- **Wegagen Bank × Ethiopian Airlines invitation** — bilingual, invitation-only client website for the ShebaMiles and Virtual Cards launch. The repository and client materials are private; a demonstration can be shared on request.
+- **Knowledge Workspace** — a notes and knowledge-management application in development, built with Next.js, React, and TypeScript. Source repository is currently private.
+- **Wedding Invitation** — interactive invitation experience with RSVP and QR-code features. [Source code](https://github.com/Joep16/Wedding-invitation)
+- **ErtaleTech** — PHP/MySQL business website and database-driven application. [Source code](https://github.com/Joep16/ErtaleTech)
 
-## 🛠️ Technologies Used
+## Built with
 
 - HTML5
 - CSS3
 - JavaScript
 - Formspree
-- Git & GitHub
+- Git and GitHub
 
----
-
-## 📂 Project Structure
-
-```bash
-Portfolio/
-│
-├── index.html
-├── css/style.css
-├── js/script.js
-├── assets/
-└── README.md
-```
-
----
-
-## ⚙️ Installation
+## Run locally
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/joep16/Portfolio.git
-```
-
-Open the project folder:
-
-```bash
+git clone https://github.com/Joep16/Portfolio.git
 cd Portfolio
 ```
 
-Run the project by opening `index.html` in your browser.
+Open `index.html` in a browser, or use a local development server such as the VS Code Live Server extension.
+
+## Contact
+
+- GitHub: https://github.com/Joep16
+- Portfolio: https://portfolio-jade-ten-29.vercel.app
 
 ---
 
-## 📱 Responsive Design
-
-This portfolio is optimized for:
-- Mobile devices
-- Tablets
-- Desktop screens
-
----
-
-## 🎯 Future Improvements
-
-- Add dark mode
-- Add animations and transitions
-- Improve project filtering
-- Add backend contact form
-- Deploy live version
-
----
-
-## 👨‍💻 Author
-
-GitHub: https://github.com/joep16
-
----
-
-## ⭐ Support
-
-If you like this project, consider giving it a star ⭐
+Designed and built by Yohannes Gebreselassie.
