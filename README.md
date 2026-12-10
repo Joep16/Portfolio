@@ -1,92 +1,33 @@
-# Personal Portfolio Website
+# Yohannes Gebreselassie — Portfolio
 
-A modern and responsive personal portfolio website built to showcase my projects, skills, and experience as a Computer Science developer.
+My portfolio website, based in Addis Ababa, Ethiopia.
 
-## 🚀 Live Preview
+Live site: https://portfolio-jade-ten-29.vercel.app
 
-Coming Soon...
+## Projects
 
----
+- **Wegagen Bank × Ethiopian Airlines invitation** — a bilingual invitation website I built for the ShebaMiles and Virtual Cards launch. The client work and repository are private; I can share a demonstration on request.
+- **Knowledge Workspace** — a notes app I'm building with Next.js, React, and TypeScript. The repository is private while development continues.
+- **Wedding Invitation** — an invitation website with RSVP and QR-code features. [Source code](https://github.com/Joep16/Wedding-invitation)
+- **ErtaleTech** — a PHP/MySQL business website and stock and lead management application. [Source code](https://github.com/Joep16/ErtaleTech)
 
-## 📌 Features
+## Built with
 
-- Responsive design for desktop and mobile
-- Modern UI/UX layout
-- Project showcase section
-- Skills and technologies section
-- Contact section
-- Smooth navigation
-- Clean and organized structure
-
----
-
-## 🛠️ Technologies Used
-
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
 - Formspree
-- Git & GitHub
 
----
-
-## 📂 Project Structure
+## Run locally
 
 ```bash
-Portfolio/
-│
-├── index.html
-├── css/style.css
-├── js/script.js
-├── assets/
-└── README.md
-```
-
----
-
-## ⚙️ Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/joep16/Portfolio.git
-```
-
-Open the project folder:
-
-```bash
+git clone https://github.com/Joep16/Portfolio.git
 cd Portfolio
 ```
 
-Run the project by opening `index.html` in your browser.
+Open `index.html` in a browser, or run it with the VS Code Live Server extension.
 
----
+## Contact
 
-## 📱 Responsive Design
-
-This portfolio is optimized for:
-- Mobile devices
-- Tablets
-- Desktop screens
-
----
-
-## 🎯 Future Improvements
-
-- Add dark mode
-- Add animations and transitions
-- Improve project filtering
-- Add backend contact form
-- Deploy live version
-
----
-
-## 👨‍💻 Author
-
-GitHub: https://github.com/joep16
-
----
-
-## ⭐ Support
-
-If you like this project, consider giving it a star ⭐
+- GitHub: https://github.com/Joep16
+- Portfolio: https://portfolio-jade-ten-29.vercel.app

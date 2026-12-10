@@ -1,46 +1,76 @@
-const sections = document.querySelectorAll('.section');
-const navLinks = document.querySelectorAll('.navbar a');
-const progressBars = document.querySelectorAll('.progress div');
+const sections = document.querySelectorAll(".section");
+const navLinks = document.querySelectorAll(".navbar a[href^='#']");
+const progressBar = document.querySelector(".progress-bar");
+const scrollTopButton = document.querySelector(".scroll-top");
 
-window.addEventListener('scroll', () => {
+function updateScrollProgress() {
+    const scrollableHeight =
+        document.documentElement.scrollHeight - window.innerHeight;
+    const progress = scrollableHeight > 0
+        ? (window.scrollY / scrollableHeight) * 100
+        : 0;
 
-    /* Scroll Progress */
-    const scrollTop = document.documentElement.scrollTop;
-    const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-    const scrollPercent = (scrollTop / scrollHeight) * 100;
-    document.querySelector('.progress-bar').style.width = scrollPercent + "%";
+    if (progressBar) {
+        progressBar.style.width = `${Math.min(progress, 100)}%`;
+    }
 
-    /* Section Scroll */
-    sections.forEach(section => {
-        const top = section.getBoundingClientRect().top;
-        if (top < window.innerHeight * 0.85) {
-            section.classList.add('visible');
+    if (scrollTopButton) {
+        scrollTopButton.classList.toggle("visible", window.scrollY > 500);
+    }
+}
+
+function updateActiveNavigation() {
+    const marker = window.scrollY + 180;
+    let currentSection = "home";
+
+    sections.forEach((section) => {
+        if (marker >= section.offsetTop) {
+            currentSection = section.id;
         }
     });
 
-    /* Active Nav */
-    sections.forEach(section => {
-        const top = window.scrollY;
-        const offset = section.offsetTop - 150;
-        const height = section.offsetHeight;
-        const id = section.getAttribute('id');
-
-        if (top >= offset && top < offset + height) {
-            navLinks.forEach(link => {
-                link.classList.remove('active');
-                if (link.getAttribute('href') === '#' + id) {
-                    link.classList.add('active');
-                }
-            });
+    navLinks.forEach((link) => {
+        const isActive = link.getAttribute("href") === `#${currentSection}`;
+        link.classList.toggle("active", isActive);
+        if (isActive) {
+            link.setAttribute("aria-current", "location");
+        } else {
+            link.removeAttribute("aria-current");
         }
     });
+}
 
-    /* Animate Skills */
-    progressBars.forEach(bar => {
-        const top = bar.getBoundingClientRect().top;
-        if (top < window.innerHeight * 0.9) {
-            bar.style.width = bar.parentElement.querySelector('div').style.width || bar.style.width;
-        }
-    });
+const revealSections = () => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+        !("IntersectionObserver" in window)) {
+        sections.forEach((section) => section.classList.add("visible"));
+        return;
+    }
 
-});
+    const observer = new IntersectionObserver((entries, currentObserver) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                currentObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.08 });
+
+    sections.forEach((section) => observer.observe(section));
+};
+
+let scrollTicking = false;
+window.addEventListener("scroll", () => {
+    if (!scrollTicking) {
+        window.requestAnimationFrame(() => {
+            updateScrollProgress();
+            updateActiveNavigation();
+            scrollTicking = false;
+        });
+        scrollTicking = true;
+    }
+}, { passive: true });
+
+revealSections();
+updateScrollProgress();
+updateActiveNavigation();
